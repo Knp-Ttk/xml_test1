@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<homepages xmlns:xlink="http://www.w3.org/1999/xlink">
-  <homepage class="movie" xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=gMC8kkwbIQQ">Movie</homepage>
-  <homepage class="music" xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=kagoEGKHZvU">Song</homepage>
-</homepages>
+<webpage>
+  <title>Introduction to HTML</title>
+  <heading>My First Web Page</heading>
+  <profile>
+    <name>Kanapong Tektrakul</name>
+    <hobby>watching Youtube</hobby>
+    <favorites>
+      <movie url="https://www.youtube.com/watch?v=gMC8kkwbIQQ">Obsession</movie>
+      <music url="https://www.youtube.com/watch?v=kagoEGKHZvU">Night dancer</music>
+    </favorites>
+  </profile>
+</webpage>
